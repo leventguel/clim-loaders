@@ -1,0 +1,1 @@
+rlwrap sbcl --load 'quicklisp/setup.lisp' --eval '(ql:quickload :clim-listener)' --eval '(clim-listener:run-listener :new-process t)'

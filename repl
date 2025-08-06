@@ -1,0 +1,4 @@
+#!/bin/bash
+export SBCL_HOME=/usr/lib/sbcl
+export MY_SBCL="/usr/bin/sbcl --core /usr/lib/sbcl/sbcl.core --load repl.lisp"
+exec rlwrap -b "[]()'\" " --remember -c -f /home/inline/.sbcl_completions -H /home/inline/.sbcl_history -s 65535 $MY_SBCL

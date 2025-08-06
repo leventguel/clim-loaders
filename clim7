@@ -1,0 +1,4 @@
+#!/bin/bash
+export SBCL_HOME=/usr/lib/sbcl
+export MY_SBCL="/usr/bin/sbcl --core /usr/lib/sbcl/sbcl.core --load createnewlim7.lisp"
+CL_SOURCE_REGISTRY=/home/inline/common-lisp/source/asdf//:/home/inline/quicklisp/dists/quicklisp/software// rlwrap -l "/home/inline/clim-log7" -b "[]()'\" " --remember -c -f /home/inline/.sbcl_completions -H /home/inline/.sbcl_history -s 65535 $MY_SBCL

@@ -1,0 +1,578 @@
+
+
+[rlwrap] Tue Oct 13 17:16:58 2020
+
+This is SBCL 2.0.9.16-069a5ba09, an implementation of ANSI Common Lisp.
+More information about SBCL is available at <http://www.sbcl.org/>.
+
+SBCL is free software, provided as is, with absolutely no warranty.
+It is mostly in the public domain; some portions are provided under
+BSD-style licenses.  See the CREDITS and COPYING files in the
+distribution for more information.
+WARNING: redefining XLIB::DISPLAY-KEYBOARD-MAPPING in DEFUN
+WARNING:
+   redefining ASDF/ACTION:PERFORM :AROUND (#<STANDARD-CLASS ASDF/LISP-ACTION:LOAD-OP>
+                                           #<STANDARD-CLASS ASDF/LISP-ACTION:CL-SOURCE-FILE>) in DEFMETHOD
+WARNING: System definition file #P"/home/inline/source/quicklisp/software/cl-fad-20200610-git/cl-fad.asd" contains definition for system "cl-fad-test". Please only define "cl-fad" and secondary systems with a name starting with "cl-fad/" (e.g. "cl-fad/test") in that file.
+WARNING: System definition file #P"/home/inline/source/quicklisp/software/flexi-streams-20200715-git/flexi-streams.asd" contains definition for system "flexi-streams-test". Please only define "flexi-streams" and secondary systems with a name starting with "flexi-streams/" (e.g. "flexi-streams/test") in that file.
+WARNING: System definition file #P"/home/inline/source/quicklisp/software/ieee-floats-20170830-git/ieee-floats.asd" contains definition for system "ieee-floats-tests". Please only define "ieee-floats" and secondary systems with a name starting with "ieee-floats/" (e.g. "ieee-floats/test") in that file.
+WARNING: System definition file #P"/home/inline/source/quicklisp/software/parse-float-20200218-git/parse-float.asd" contains definition for system "parse-float-tests". Please only define "parse-float" and secondary systems with a name starting with "parse-float/" (e.g. "parse-float/test") in that file.
+WARNING: System definition file #P"/home/inline/source/clim-work/mcclim-0.9.8-dev/Extensions/bezier/mcclim-bezier.asd" contains definition for system "mcclim-bezier-core". Please only define "mcclim-bezier" and secondary systems with a name starting with "mcclim-bezier/" (e.g. "mcclim-bezier/test") in that file.
+WARNING: System definition file #P"/home/inline/source/clim-work/mcclim-0.9.8-dev/Extensions/bezier/mcclim-bezier.asd" contains definition for system "mcclim-bezier-clx". Please only define "mcclim-bezier" and secondary systems with a name starting with "mcclim-bezier/" (e.g. "mcclim-bezier/test") in that file.
+WARNING: redefining CLIM-INTERNALS::FINALIZE-QUERY-RECORD in DEFGENERIC
+WARNING: redefining COMMON-LISP:READ in DEFUN
+WARNING: redefining COMMON-LISP:READ-PRESERVING-WHITESPACE in DEFUN
+WARNING: redefining EMACS-INSPECT (#<SB-PCL:SYSTEM-CLASS COMMON-LISP:T>) in DEFMETHOD
+WARNING: redefining SWANK/SBCL::SBCL-WITH-NEW-STEPPER-P in DEFUN
+WARNING: redefining SWANK/SBCL::SBCL-WITH-WEAK-HASH-TABLES in DEFUN
+WARNING: redefining SWANK/SBCL::SBCL-WITH-XREF-P in DEFUN
+WARNING: redefining SWANK/SBCL::SBCL-WITH-RESTART-FRAME in DEFUN
+WARNING: redefining SWANK/SBCL::SBCL-WITH-SETF-INVERSE-META-INFO in DEFUN
+WARNING: redefining SWANK-MOP:SLOT-DEFINITION-DOCUMENTATION in DEFUN
+WARNING: redefining SWANK/SBCL::RESOLVE-HOSTNAME in DEFUN
+WARNING: redefining SWANK/SBCL::SIGIO-HANDLER in DEFUN
+WARNING: redefining SWANK/SBCL::SET-SIGIO-HANDLER in DEFUN
+WARNING: redefining SWANK/SBCL::ENABLE-SIGIO-ON-FD in DEFUN
+WARNING: redefining SWANK/SBCL::FD-STREAM-INPUT-BUFFER-EMPTY-P in DEFUN
+WARNING: redefining SWANK/SBCL::INPUT-READY-P in DEFUN
+WARNING: redefining SWANK/SBCL::MAKE-SOCKET-IO-STREAM in DEFUN
+WARNING: redefining SWANK/SBCL::ACCEPT in DEFUN
+WARNING: redefining SWANK/SBCL::FEATURE-IN-LIST-P in DEFUN
+WARNING: redefining SWANK/SBCL::SHEBANG-READER in DEFUN
+WARNING: redefining SWANK/SBCL::SHEBANG-READTABLE in DEFUN
+WARNING: redefining SWANK/SBCL::SBCL-PACKAGE-P in DEFUN
+WARNING: redefining SWANK/SBCL::SBCL-SOURCE-FILE-P in DEFUN
+WARNING: redefining SWANK/SBCL::GUESS-READTABLE-FOR-FILENAME in DEFUN
+WARNING: redefining SWANK/SBCL::CALL-WITH-DEBOOTSTRAPPING in DEFUN
+WARNING: redefining SWANK/SBCL::WITH-DEBOOTSTRAPPING in DEFMACRO
+WARNING: redefining SWANK/SBCL::HANDLE-NOTIFICATION-CONDITION in DEFUN
+WARNING: redefining SWANK/SBCL::SIGNAL-COMPILER-CONDITION in DEFUN
+WARNING: redefining SWANK/SBCL::REAL-CONDITION in DEFUN
+WARNING: redefining SWANK/SBCL::CONDITION-REFERENCES in DEFUN
+WARNING: redefining SWANK/SBCL::COMPILER-NOTE-LOCATION in DEFUN
+WARNING: redefining SWANK/SBCL::COMPILING-FROM-BUFFER-P in DEFUN
+WARNING: redefining SWANK/SBCL::COMPILING-FROM-FILE-P in DEFUN
+WARNING: redefining SWANK/SBCL::COMPILING-FROM-GENERATED-CODE-P in DEFUN
+WARNING: redefining SWANK/SBCL::LOCATE-COMPILER-NOTE in DEFUN
+WARNING: redefining SWANK/SBCL::BRIEF-COMPILER-MESSAGE-FOR-EMACS in DEFUN
+WARNING: redefining SWANK/SBCL::COMPILER-ERROR-CONTEXT in DEFUN
+WARNING: redefining SWANK/SBCL::COMPILER-SOURCE-PATH in DEFUN
+WARNING: redefining SWANK/SBCL::COMPILER-POLICY in DEFUN
+WARNING: redefining (COMMON-LISP:SETF SWANK/SBCL::COMPILER-POLICY) in DEFUN
+WARNING: redefining SWANK/SBCL::WITH-COMPILER-POLICY in DEFMACRO
+WARNING: redefining SWANK/SBCL::TEMPNAM in DEFUN
+WARNING: redefining SWANK/SBCL::TEMP-FILE-NAME in DEFUN
+WARNING: redefining SWANK/SBCL::DEFINITION-SPECIFIER in DEFUN
+WARNING: redefining SWANK/SBCL::MAKE-DSPEC in DEFUN
+WARNING: redefining SWANK/SBCL::WITH-DEFINITION-SOURCE in DEFMACRO
+WARNING: redefining SWANK/SBCL::CATEGORIZE-DEFINITION-SOURCE in DEFUN
+WARNING: redefining SWANK/SBCL::FORM-NUMBER-POSITION in DEFUN
+WARNING: redefining SWANK/SBCL::FILE-FORM-NUMBER-POSITION in DEFUN
+WARNING: redefining SWANK/SBCL::STRING-FORM-NUMBER-POSITION in DEFUN
+WARNING: redefining SWANK/SBCL::DEFINITION-SOURCE-BUFFER-LOCATION in DEFUN
+WARNING: redefining SWANK/SBCL::DEFINITION-SOURCE-FILE-LOCATION in DEFUN
+WARNING: redefining SWANK/SBCL::DEFINITION-SOURCE-BUFFER-AND-FILE-LOCATION in DEFUN
+WARNING: redefining SWANK/SBCL::DEFINITION-SOURCE-FOR-EMACS in DEFUN
+WARNING: redefining SWANK/SBCL::SOURCE-FILE-POSITION in DEFUN
+WARNING: redefining SWANK/SBCL::SOURCE-HINT-SNIPPET in DEFUN
+WARNING: redefining SWANK/SBCL::FUNCTION-SOURCE-LOCATION in DEFUN
+WARNING: redefining SWANK/SBCL::SETF-EXPANDER in DEFUN
+WARNING: redefining SWANK/SBCL::DEFXREF in DEFMACRO
+WARNING: redefining SWANK/SBCL::SOURCE-LOCATION-FOR-XREF-DATA in DEFUN
+WARNING: redefining SWANK/SBCL::SANITIZE-XREFS in DEFUN
+WARNING: redefining SWANK/SBCL::IGNORED-XREF-FUNCTION-NAMES in DEFUN
+WARNING: redefining SWANK/SBCL::FUNCTION-DSPEC in DEFUN
+WARNING: redefining SWANK/SBCL::MAKE-INVOKE-DEBUGGER-HOOK in DEFUN
+WARNING: redefining SWANK/SBCL::SET-BREAK-HOOK in DEFUN
+WARNING: redefining SWANK/SBCL::CALL-WITH-BREAK-HOOK in DEFUN
+WARNING: redefining SWANK/SBCL::EXTERNALIZE-REFERENCE in DEFUN
+WARNING: redefining SWANK/SBCL::NTH-FRAME in DEFUN
+WARNING: redefining SWANK/SBCL::CODE-LOCATION-SOURCE-LOCATION in DEFUN
+WARNING: redefining SWANK/SBCL::FILE-SOURCE-LOCATION in DEFUN
+WARNING: redefining SWANK/SBCL::FALLBACK-SOURCE-LOCATION in DEFUN
+WARNING: redefining SWANK/SBCL::LISP-SOURCE-LOCATION in DEFUN
+WARNING: redefining SWANK/SBCL::EMACS-BUFFER-SOURCE-LOCATION in DEFUN
+WARNING: redefining SWANK/SBCL::SOURCE-FILE-SOURCE-LOCATION in DEFUN
+WARNING: redefining SWANK/SBCL::CODE-LOCATION-DEBUG-SOURCE-NAME in DEFUN
+WARNING: redefining SWANK/SBCL::CODE-LOCATION-DEBUG-SOURCE-CREATED in DEFUN
+WARNING: redefining SWANK/SBCL::CODE-LOCATION-DEBUG-FUN-FUN in DEFUN
+WARNING: redefining SWANK/SBCL::CODE-LOCATION-HAS-DEBUG-BLOCK-INFO-P in DEFUN
+WARNING: redefining SWANK/SBCL::STREAM-SOURCE-POSITION in DEFUN
+WARNING: redefining SWANK/SBCL::STRING-SOURCE-POSITION in DEFUN
+WARNING: redefining SWANK/SBCL::FRAME-DEBUG-VARS in DEFUN
+WARNING: redefining SWANK/SBCL::DEBUG-VAR-VALUE in DEFUN
+WARNING: redefining SWANK/SBCL::DEBUG-VAR-INFO in DEFUN
+WARNING: redefining SWANK/SBCL::NEXT-THREAD-ID in DEFUN
+WARNING: redefining SWANK/SBCL::COPY-MAILBOX in DEFUN
+WARNING: redefining SWANK/SBCL::MAILBOX-P in DEFUN
+WARNING: redefining (COMMON-LISP:SETF SWANK/SBCL::MAILBOX.THREAD) in DEFUN
+WARNING: redefining SWANK/SBCL::MAILBOX.THREAD in DEFUN
+WARNING: redefining (COMMON-LISP:SETF SWANK/SBCL::MAILBOX.MUTEX) in DEFUN
+WARNING: redefining SWANK/SBCL::MAILBOX.MUTEX in DEFUN
+WARNING: redefining (COMMON-LISP:SETF SWANK/SBCL::MAILBOX.WAITQUEUE) in DEFUN
+WARNING: redefining SWANK/SBCL::MAILBOX.WAITQUEUE in DEFUN
+WARNING: redefining (COMMON-LISP:SETF SWANK/SBCL::MAILBOX.QUEUE) in DEFUN
+WARNING: redefining SWANK/SBCL::MAILBOX.QUEUE in DEFUN
+WARNING: redefining SWANK/SBCL::MAKE-MAILBOX in DEFUN
+WARNING: redefining SWANK/SBCL::MAILBOX in DEFUN
+WARNING: redefining SWANK/SBCL::TOGGLE-TRACE-AUX in DEFUN
+WARNING: redefining SWANK/SBCL::PROCESS-FSPEC in DEFUN
+WARNING: redefining SWANK/SBCL::SYS-EXECV in DEFUN
+WARNING: redefining SWANK/SBCL::EXECV in DEFUN
+WARNING: redefining SWANK/SBCL::RUNTIME-PATHNAME in DEFUN
+WARNING: redefining SWANK/SBCL::SBCL-VERSION>= in DEFUN
+WARNING: redefining SWANK/SBCL::SBCL-WRAP in DEFUN
+WARNING: SWANK/BACKEND also exports the following symbols:
+  (SWANK/BACKEND:SLDB-STEP-NEXT SWANK/BACKEND:CALL-WITH-LOCK-HELD SWANK/BACKEND:WHO-BINDS
+                                SWANK/BACKEND:MAKE-WEAK-KEY-HASH-TABLE SWANK/BACKEND:FIND-DEFINITIONS
+                                SWANK/BACKEND:FORMAT-STRING-EXPAND SWANK/BACKEND:FRAME-CALL
+                                SWANK/BACKEND:MAKE-AUTO-FLUSH-THREAD SWANK/BACKEND:FIND-REGISTERED
+                                SWANK/BACKEND:PACKAGE-LOCAL-NICKNAMES
+                                SWANK/BACKEND:INITIALIZE-MULTIPROCESSING
+                                SWANK/BACKEND:DESCRIBE-SYMBOL-FOR-EMACS SWANK/BACKEND:CALL-WITH-DEBUGGER-HOOK
+                                SWANK/BACKEND:SET-DEFAULT-INITIAL-BINDING SWANK/BACKEND:WAKE-THREAD
+                                SWANK/BACKEND:WHO-CALLS SWANK/BACKEND:CALL-WITH-DEBUGGING-ENVIRONMENT
+                                SWANK/BACKEND:COMPILER-MACROEXPAND-1 SWANK/BACKEND:TYPE-SPECIFIER-P
+                                SWANK/BACKEND:DESCRIBE-PRIMITIVE-TYPE SWANK/BACKEND:DISASSEMBLE-FRAME
+                                SWANK/BACKEND:THREAD-ID SWANK/BACKEND:WRAP SWANK/BACKEND:FLOAT-INFINITY-P
+                                SWANK/BACKEND:SAVE-IMAGE SWANK/BACKEND:WHO-REFERENCES
+                                SWANK/BACKEND:PRINT-FRAME SWANK/BACKEND:GRAY-PACKAGE-NAME
+                                SWANK/BACKEND:CALL-WITH-SYNTAX-HOOKS SWANK/BACKEND:GUESS-EXTERNAL-FORMAT
+                                SWANK/BACKEND:SWANK-COMPILE-FILE SWANK/BACKEND:LISP-IMPLEMENTATION-PROGRAM
+                                SWANK/BACKEND:SOCKET-FD SWANK/BACKEND:INSTALL-DEBUGGER-GLOBALLY
+                                SWANK/BACKEND:BACKGROUND-SAVE-IMAGE SWANK/BACKEND:VALID-FUNCTION-NAME-P
+                                SWANK/BACKEND:WHO-MACROEXPANDS SWANK/BACKEND:EMACS-CONNECTED
+                                SWANK/BACKEND:SLDB-STEP-INTO SWANK/BACKEND:FIND-SOURCE-LOCATION
+                                SWANK/BACKEND:ACTIVATE-STEPPING SWANK/BACKEND:WAIT-FOR-INPUT
+                                SWANK/BACKEND:DUP SWANK/BACKEND:UNPROFILE SWANK/BACKEND:PROFILE
+                                SWANK/BACKEND:SLDB-STEPPER-CONDITION-P SWANK/BACKEND:WHO-SPECIALIZES
+                                SWANK/BACKEND:FUNCTION-NAME SWANK/BACKEND:SLDB-STEP-OUT
+                                SWANK/BACKEND:INSTALL-SIGINT-HANDLER SWANK/BACKEND:THREAD-STATUS
+                                SWANK/BACKEND:MAKE-LOCK SWANK/BACKEND:ALL-THREADS SWANK/BACKEND:CLOSE-SOCKET
+                                SWANK/BACKEND:WHO-SETS SWANK/BACKEND:FIND-LOCALLY-NICKNAMED-PACKAGE
+                                SWANK/BACKEND:COMPUTE-BACKTRACE SWANK/BACKEND:THREAD-ATTRIBUTES
+                                SWANK/BACKEND:RECEIVE SWANK/BACKEND:EXEC-IMAGE SWANK/BACKEND:CREATE-SOCKET
+                                SWANK/BACKEND:DESCRIBE-DEFINITION SWANK/BACKEND:SWANK-COMPILE-STRING
+                                SWANK/BACKEND:RECEIVE-IF SWANK/BACKEND:SEND SWANK/BACKEND:KILL-THREAD
+                                SWANK/BACKEND:CALLS-WHO SWANK/BACKEND:FILENAME-TO-PATHNAME
+                                SWANK/BACKEND:LIST-CALLEES SWANK/BACKEND:ADD-SIGIO-HANDLER
+                                SWANK/BACKEND:CALL-WITH-USER-BREAK-HANDLER
+                                SWANK/BACKEND:DEFAULT-READTABLE-ALIST SWANK/BACKEND:COMPILER-MACROEXPAND
+                                SWANK/BACKEND:REGISTER-THREAD SWANK/BACKEND:LOCAL-PORT
+                                SWANK/BACKEND:FIND-EXTERNAL-FORMAT SWANK/BACKEND:THREAD-ALIVE-P
+                                SWANK/BACKEND:COLLECT-MACRO-FORMS SWANK/BACKEND:SET-STREAM-TIMEOUT
+                                SWANK/BACKEND:INTERRUPT-THREAD SWANK/BACKEND:FRAME-PACKAGE
+                                SWANK/BACKEND:CONDITION-EXTRAS SWANK/BACKEND:UNWRAP
+                                SWANK/BACKEND:FRAME-VAR-VALUE SWANK/BACKEND:EVAL-IN-FRAME
+                                SWANK/BACKEND:STRING-TO-UTF8 SWANK/BACKEND:PRINT-CONDITION
+                                SWANK/BACKEND:LISP-IMPLEMENTATION-TYPE-NAME
+                                SWANK/BACKEND:MAKE-WEAK-VALUE-HASH-TABLE SWANK/BACKEND:ADD-FD-HANDLER
+                                SWANK/BACKEND:UTF8-TO-STRING SWANK/BACKEND:PREFERRED-COMMUNICATION-STYLE
+                                SWANK/BACKEND:THREAD-NAME SWANK/BACKEND:FRAME-RESTARTABLE-P
+                                SWANK/BACKEND:WRAPPED-P SWANK/BACKEND:FIND-THREAD
+                                SWANK/BACKEND:MACROEXPAND-ALL SWANK/BACKEND:LIST-CALLERS
+                                SWANK/BACKEND:PATHNAME-TO-FILENAME SWANK/BACKEND:MAKE-INPUT-STREAM
+                                SWANK/BACKEND:REMOVE-FD-HANDLERS SWANK/BACKEND:ARGLIST
+                                SWANK/BACKEND:FRAME-LOCALS SWANK/BACKEND:EVAL-CONTEXT
+                                SWANK/BACKEND:RETURN-FROM-FRAME SWANK/BACKEND:FLOAT-NAN-P
+                                SWANK/BACKEND:MAKE-FD-STREAM SWANK/BACKEND:MAKE-OUTPUT-STREAM
+                                SWANK/BACKEND:TOGGLE-TRACE SWANK/BACKEND:CALL-WITH-COMPILATION-HOOKS
+                                SWANK/BACKEND:GETPID SWANK/BACKEND:SLDB-BREAK-AT-START SWANK/BACKEND:SPAWN
+                                SWANK/BACKEND:HASH-TABLE-WEAKNESS SWANK/BACKEND:CHARACTER-COMPLETION-SET
+                                SWANK/BACKEND:ACCEPT-CONNECTION SWANK/BACKEND:CURRENT-THREAD
+                                SWANK/BACKEND:FRAME-CATCH-TAGS SWANK/BACKEND:REMOVE-SIGIO-HANDLERS
+                                SWANK/BACKEND:COMMAND-LINE-ARGS)
+See also:
+  The ANSI Standard, Macro DEFPACKAGE
+  The SBCL Manual, Variable *ON-PACKAGE-VARIANCE*
+WARNING: SWANK also exports the following symbols:
+  (SWANK:TOGGLE-PROFILE-FDEFINITION SWANK:INSPECT-IN-FRAME SWANK:DEBUG-NTH-THREAD
+                                    SWANK:FIND-SOURCE-LOCATION-FOR-EMACS
+                                    SWANK:COMPILE-MULTIPLE-STRINGS-FOR-EMACS
+                                    SWANK:DESCRIBE-DEFINITION-FOR-EMACS SWANK:INIT-INSPECTOR
+                                    SWANK:SWANK-MACROEXPAND SWANK:LOAD-FILE
+                                    SWANK:SLDB-BREAK-WITH-DEFAULT-DEBUGGER SWANK:TOGGLE-DEBUG-ON-SWANK-ERROR
+                                    SWANK:SIMPLE-COMPLETIONS SWANK:SLDB-NEXT SWANK:SDLB-PRINT-CONDITION
+                                    SWANK:SWANK-MACROEXPAND-1 SWANK:FIND-DEFINITION-FOR-THING
+                                    SWANK:COMPILE-FILE-FOR-EMACS SWANK:DESCRIBE-SYMBOL
+                                    SWANK:EVAL-STRING-IN-FRAME SWANK:SLDB-OUT SWANK:VALUE-FOR-EDITING
+                                    SWANK:INSPECT-FRAME-VAR SWANK:INTERACTIVE-EVAL-REGION
+                                    SWANK:SLDB-DISASSEMBLE SWANK:SIMPLE-BREAK SWANK:SWANK-EXPAND
+                                    SWANK:CONNECTION-INFO SWANK:OPERATOR-ARGLIST SWANK:PROFILE-BY-SUBSTRING
+                                    SWANK:FLOW-CONTROL-TEST SWANK:FRAME-LOCALS-AND-CATCH-TAGS
+                                    SWANK:INVOKE-NTH-RESTART SWANK:SWANK-EXPAND-1 SWANK:EVAL-AND-GRAB-OUTPUT
+                                    SWANK:INSPECT-NTH-PART SWANK:XREFS SWANK:SWANK-DELETE-PACKAGE
+                                    SWANK:UNDEFINE-FUNCTION SWANK:COMMIT-EDITED-VALUE
+                                    SWANK:PPRINT-EVAL-STRING-IN-FRAME SWANK:INSPECTOR-NTH-PART
+                                    SWANK:DESCRIBE-FUNCTION SWANK:THROW-TO-TOPLEVEL SWANK:INSPECTOR-REINSPECT
+                                    SWANK:SLDB-ABORT SWANK:SWANK-PROFILE-PACKAGE
+                                    SWANK:DEBUGGER-INFO-FOR-EMACS SWANK:COMPILE-FILE-IF-NEEDED
+                                    SWANK:START-SWANK-SERVER-IN-THREAD SWANK:INSPECTOR-HISTORY
+                                    SWANK:INSPECT-CURRENT-CONDITION SWANK:QUIT-THREAD-BROWSER
+                                    SWANK:SWANK-TOGGLE-TRACE SWANK:PPRINT-EVAL SWANK:FRAME-PACKAGE-NAME
+                                    SWANK:COMPILE-STRING-FOR-EMACS SWANK:INVOKE-NTH-RESTART-FOR-EMACS
+                                    SWANK:RE-EVALUATE-DEFVAR SWANK:QUIT-INSPECTOR
+                                    SWANK:FIND-DEFINITIONS-FOR-EMACS SWANK:SWANK-MACROEXPAND-ALL
+                                    SWANK:KILL-NTH-THREAD SWANK:XREF SWANK:INSPECTOR-RANGE
+                                    SWANK:PPRINT-INSPECTOR-PART SWANK:SET-PACKAGE
+                                    SWANK:APROPOS-LIST-FOR-EMACS SWANK:DISASSEMBLE-FORM SWANK:MOP
+                                    SWANK:SLDB-CONTINUE SWANK:INSPECTOR-POP SWANK:LIST-THREADS
+                                    SWANK:DESCRIBE-INSPECTEE SWANK:IO-SPEED-TEST
+                                    SWANK:SWANK-FORMAT-STRING-EXPAND SWANK:UPDATE-INDENTATION-INFORMATION
+                                    SWANK:SWANK-REQUIRE SWANK:INSPECTOR-NEXT SWANK:UNINTERN-SYMBOL SWANK:PING
+                                    SWANK:SWANK-COMPILER-MACROEXPAND SWANK:INTERACTIVE-EVAL
+                                    SWANK:SWANK-COMPILER-MACROEXPAND-1 SWANK:UNTRACE-ALL
+                                    SWANK:LIST-ALL-PACKAGE-NAMES SWANK:TOGGLE-BREAK-ON-SIGNALS
+                                    SWANK:INSPECTOR-CALL-NTH-ACTION SWANK:BACKTRACE SWANK:INSPECTOR-EVAL
+                                    SWANK:DOCUMENTATION-SYMBOL SWANK:INSPECTOR-TOGGLE-VERBOSE
+                                    SWANK:SLDB-RETURN-FROM-FRAME)
+See also:
+  The ANSI Standard, Macro DEFPACKAGE
+  The SBCL Manual, Variable *ON-PACKAGE-VARIANCE*
+WARNING: redefining EMACS-INSPECT (#<SB-PCL:SYSTEM-CLASS COMMON-LISP:T>) in DEFMETHOD
+WARNING: redefining EMACS-INSPECT (#<SB-PCL:SYSTEM-CLASS COMMON-LISP:T>) in DEFMETHOD
+WARNING: redefining ESA-IO:BUFFER in DEFGENERIC
+WARNING: redefining FLEXICHAIN:INSERT-SEQUENCE in DEFGENERIC
+WARNING: redefining DREI-UNDO:UNDO-TREE in DEFGENERIC
+WARNING: redefining DREI:ACTIVE in DEFGENERIC
+WARNING: redefining DREI:DISPLAY-DREI-VIEW-CONTENTS in DEFGENERIC
+WARNING: redefining DREI-MOTION:FORWARD-ONE-LIST in DEFGENERIC
+WARNING: redefining DREI-MOTION:BACKWARD-ONE-LIST in DEFGENERIC
+WARNING: redefining DEFAULT-IMAGE NIL in DEFMETHOD
+WARNING: redefining CLIM-INTERNALS::MAKE-ACTIVATION-GESTURES in DEFUN
+WARNING: redefining CLIM-INTERNALS::MAKE-DELIMITER-GESTURES in DEFUN
+; in: LAMBDA (IMAGE-ARRAY CONVERTED-DATA MASK-DATA WIDTH HEIGHT INKS)
+;     (CLIM-CLX::CONVERSION-BODY)
+; --> LET MULTIPLE-VALUE-BIND MULTIPLE-VALUE-CALL FUNCTION DOTIMES DO BLOCK LET 
+; --> TAGBODY TAGBODY DOTIMES DO BLOCK LET TAGBODY TAGBODY LET AREF LET* 
+; ==>
+;   (SB-KERNEL:HAIRY-DATA-VECTOR-REF ARRAY SB-INT:INDEX)
+; 
+; note: unable to
+;   avoid runtime dispatch on array element type
+; due to type uncertainty:
+;   The first argument is a (AND (ARRAY * (* *)) (NOT (SIMPLE-ARRAY (UNSIGNED-BYTE 8) (* *)))
+;                                (NOT (SIMPLE-ARRAY FIXNUM (* *)))), not a SIMPLE-ARRAY.
+; in: LAMBDA (IMAGE-ARRAY CONVERTED-DATA MASK-DATA WIDTH HEIGHT INKS)
+;     (CLIM-CLX::CONVERSION-BODY)
+; --> LET MULTIPLE-VALUE-BIND MULTIPLE-VALUE-CALL FUNCTION DOTIMES DO BLOCK LET 
+; --> TAGBODY TAGBODY DOTIMES DO BLOCK LET TAGBODY TAGBODY LET AREF LET* 
+; ==>
+;   (SB-KERNEL:HAIRY-DATA-VECTOR-REF ARRAY SB-INT:INDEX)
+; 
+; note: unable to
+;   avoid runtime dispatch on array element type
+; due to type uncertainty:
+;   The first argument is a (AND (ARRAY * (* *)) (NOT (SIMPLE-ARRAY (UNSIGNED-BYTE 8) (* *)))
+;                                (NOT (SIMPLE-ARRAY FIXNUM (* *)))), not a SIMPLE-ARRAY.
+WARNING: redefining CLIM-CLX::INITIALIZE-CLX in DEFGENERIC
+WARNING: redefining ZPB-TTF::LOCATION in DEFGENERIC
+WARNING:
+   redefining (SETF MEDIUM-TEXT-STYLE) :BEFORE (#<SB-PCL:SYSTEM-CLASS COMMON-LISP:T>
+                                                #<STANDARD-CLASS CLIM-CLX::CLX-MEDIUM>) in DEFMETHOD
+WARNING: redefining CLIM-TAB-LAYOUT:TAB-LAYOUT-PAGES in DEFGENERIC
+WARNING: redefining CLIM-TAB-LAYOUT:TAB-LAYOUT-ENABLED-PAGE in DEFGENERIC
+WARNING: redefining CLIM-TAB-LAYOUT:TAB-PAGE-TAB-LAYOUT in DEFGENERIC
+WARNING: redefining CLIM-TAB-LAYOUT:TAB-PAGE-PANE in DEFGENERIC
+WARNING: redefining CLIM-TAB-LAYOUT:TAB-PAGE-TITLE in DEFGENERIC
+WARNING: redefining CLIM-TAB-LAYOUT:TAB-PAGE-PRESENTATION-TYPE in DEFGENERIC
+WARNING: redefining CLIM-TAB-LAYOUT:TAB-PAGE-DRAWING-OPTIONS in DEFGENERIC
+WARNING: redefining (COMMON-LISP:SETF CLIM-TAB-LAYOUT:TAB-LAYOUT-ENABLED-PAGE) in DEFGENERIC
+; 
+; compilation unit finished
+;   printed 2 notes
+Loading mime types from /etc/mime.types
+Loading mailcap from /etc/mailcap
+WARNING: redefining CLIM-LISTENER::MIME-TYPE-TO-COMMAND in DEFGENERIC
+WARNING:
+   redefining PRINT-OBJECT (#<SB-PCL:SYSTEM-CLASS COMMON-LISP:T>
+                            #<SB-PCL:SYSTEM-CLASS COMMON-LISP:T>) in DEFMETHOD
+WARNING:
+   redefining CLIM-INTERNALS::%PRESENTATION-TYPEP (#<SB-PCL:SYSTEM-CLASS COMMON-LISP:T>
+                                                   #<SB-PCL:SYSTEM-CLASS COMMON-LISP:T>
+                                                   #<SB-PCL:SYSTEM-CLASS COMMON-LISP:T>) in DEFMETHOD
+;; try (CLIM-DEMO:DEMODEMO)
+WARNING: redefining READ-FRAME-COMMAND (#<STANDARD-CLASS CLIM-LISTENER::LISTENER>) in DEFMETHOD
+WARNING: redefining CLIM-LISTENER::PRINT-LISTENER-PROMPT in DEFUN
+WARNING: redefining FRAME-ALL-LAYOUTS (#<STANDARD-CLASS CLIM-LISTENER::LISTENER>) in DEFMETHOD
+WARNING:
+   redefining GENERATE-PANES (#<STANDARD-CLASS CLIM:FRAME-MANAGER>
+                              #<STANDARD-CLASS CLIM-LISTENER::LISTENER>) in DEFMETHOD
+WARNING: redefining CLIM-LISTENER::DEFINE-LISTENER-COMMAND in DEFMACRO
+WARNING: redefining CLIM-LISTENER:RUN-LISTENER in DEFUN
+WARNING: redefining FRAME-STANDARD-OUTPUT (#<STANDARD-CLASS CLIM-LISTENER::LISTENER>) in DEFMETHOD
+
+ machine-epsilon-single: 1.1920929f-7 
+ machine-epsilon-double: 2.220446049250313e-16 
+ epsi-sig-single-p? T 
+ epsi-sig-double-p? T 
+
+Happy lisping!
+
+Machine: Intel(R) Core(TM) i7-4800MQ CPU @ 2.70GHz
+OS: Linux 5.4.0-48-generic
+Host: tango-zero
+Implementation: SBCL
+Type: X86-64
+Version: 2.0.9.16-069a5ba09
+
+Time: 17:17:06 Date: Tuesday, 13.10.2020, GMT+1
+
+CL-USER> (load "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp")
+
+T
+CL-USER> (distance 'p2)
+
+debugger invoked on a UNBOUND-VARIABLE in thread
+#<THREAD "main thread" RUNNING {1001570A13}>:
+  The variable NULL is unbound.
+
+Type HELP for debugger help, or (SB-EXT:EXIT) to exit from SBCL.
+
+restarts (invokable by number or by possibly-abbreviated name):
+  0: [CONTINUE   ] Retry using NULL.
+  1: [USE-VALUE  ] Use specified value.
+  2: [STORE-VALUE] Set specified value and use it.
+  3: [ABORT      ] Exit debugger, returning to top level.
+
+(SB-EVAL::GET-VARIABLE NULL #<SB-EVAL::ENV {1001FFB4B3}>)
+0] 3
+
+CL-USER> (distance p2)
+
+debugger invoked on a UNBOUND-VARIABLE in thread
+#<THREAD "main thread" RUNNING {1001570A13}>:
+  The variable P2 is unbound.
+
+Type HELP for debugger help, or (SB-EXT:EXIT) to exit from SBCL.
+
+restarts (invokable by number or by possibly-abbreviated name):
+  0: [CONTINUE   ] Retry using P2.
+  1: [USE-VALUE  ] Use specified value.
+  2: [STORE-VALUE] Set specified value and use it.
+  3: [ABORT      ] Exit debugger, returning to top level.
+
+(SB-EVAL::GET-VARIABLE P2 #<SB-EVAL::ENV {10020045E3}>)
+0] 3
+
+CL-USER> (defvar p1 (make-instance 'point :x -3 :y 5) p2 (make-instance 'point :x 7 :y -1))
+
+debugger invoked on a SB-KERNEL::ARG-COUNT-ERROR in thread
+#<THREAD "main thread" RUNNING {1001570A13}>:
+  Error while parsing arguments to DEFMACRO DEFVAR:
+    too many elements in
+      (P1 (MAKE-INSTANCE 'POINT :X -3 :Y 5) P2
+       (MAKE-INSTANCE 'POINT :X 7 :Y -1))
+    to satisfy lambda list
+      (VAR &OPTIONAL (SB-IMPL::VAL) (SB-IMPL::DOC)):
+    between 1 and 3 expected, but got 4
+
+Type HELP for debugger help, or (SB-EXT:EXIT) to exit from SBCL.
+
+restarts (invokable by number or by possibly-abbreviated name):
+  0: [ABORT] Exit debugger, returning to top level.
+
+(SB-C::CHECK-DS-LIST #<unavailable argument> #<unavailable argument> #<unavailable argument> #<unavailable argument>)
+0] 0
+
+CL-USER> (defvar p1 (make-instance 'point :x -3 :y 5)) (defvar p2 (make-instance 'point :x 7 :y -1))
+
+P1
+CL-USER> 
+P2
+CL-USER> p1
+
+#<POINT {10020124C3}>
+CL-USER> p2
+
+#<POINT {10020135F3}>
+CL-USER> (distance p2)
+
+debugger invoked on a UNBOUND-VARIABLE in thread
+#<THREAD "main thread" RUNNING {1001570A13}>:
+  The variable POINT is unbound.
+
+Type HELP for debugger help, or (SB-EXT:EXIT) to exit from SBCL.
+
+restarts (invokable by number or by possibly-abbreviated name):
+  0: [CONTINUE   ] Retry using POINT.
+  1: [USE-VALUE  ] Use specified value.
+  2: [STORE-VALUE] Set specified value and use it.
+  3: [ABORT      ] Exit debugger, returning to top level.
+
+(SB-EVAL::GET-VARIABLE POINT #<SB-EVAL::ENV {1002015453}>)
+0] 3
+
+CL-USER> (distance p1)
+
+debugger invoked on a UNBOUND-VARIABLE in thread
+#<THREAD "main thread" RUNNING {1001570A13}>:
+  The variable POINT is unbound.
+
+Type HELP for debugger help, or (SB-EXT:EXIT) to exit from SBCL.
+
+restarts (invokable by number or by possibly-abbreviated name):
+  0: [CONTINUE   ] Retry using POINT.
+  1: [USE-VALUE  ] Use specified value.
+  2: [STORE-VALUE] Set specified value and use it.
+  3: [ABORT      ] Exit debugger, returning to top level.
+
+(SB-EVAL::GET-VARIABLE POINT #<SB-EVAL::ENV {100201A623}>)
+0] 3
+
+CL-USER> (distance p1 p2)
+
+11.661903f0
+CL-USER> (distance p2 p1)
+
+11.661903f0
+CL-USER> (load "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp")
+While evaluating the form starting at line 44, column 0
+  of #P"/home/inline/lisp/clos/packages-and-classes/slot-order.lisp":
+
+debugger invoked on a SB-PCL::FIND-METHOD-LENGTH-MISMATCH in thread
+#<THREAD "main thread" RUNNING {1001570A13}>:
+  The generic function
+  #<STANDARD-GENERIC-FUNCTION COMMON-LISP-USER::DISTANCE (3)> takes 1 required
+  argument; was asked to find a method with specializers (POINT POINT)
+See also:
+  The ANSI Standard, Function FIND-METHOD
+
+Type HELP for debugger help, or (SB-EXT:EXIT) to exit from SBCL.
+
+restarts (invokable by number or by possibly-abbreviated name):
+  0: [RETRY   ] Retry EVAL of current toplevel form.
+  1: [CONTINUE] Ignore error and continue loading file "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp".
+  2: [ABORT   ] Abort loading file "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp".
+  3:            Exit debugger, returning to top level.
+
+((FLET SB-THREAD::RECURSIVE-SYSTEM-LOCK-THUNK :IN SB-PCL::REAL-GET-METHOD))
+0] 
+WARNING: Starting a poll(2) without a timeout while interrupts are disabled.
+3
+
+CL-USER> (load "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp")
+While evaluating the form starting at line 34, column 0
+  of #P"/home/inline/lisp/clos/packages-and-classes/slot-order.lisp":
+
+debugger invoked on a SB-INT:SIMPLE-PROGRAM-ERROR in thread
+#<THREAD "main thread" RUNNING {1001570A13}>:
+  attempt to add the method
+    #<STANDARD-METHOD (#<SB-PCL:SYSTEM-CLASS COMMON-LISP:T>) {1002615C03}>
+  to the generic function
+    #<STANDARD-GENERIC-FUNCTION COMMON-LISP-USER::DISTANCE (3)>;
+   but the method has fewer optional arguments than the generic function.
+
+Type HELP for debugger help, or (SB-EXT:EXIT) to exit from SBCL.
+
+restarts (invokable by number or by possibly-abbreviated name):
+  0: [RETRY   ] Retry EVAL of current toplevel form.
+  1: [CONTINUE] Ignore error and continue loading file "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp".
+  2: [ABORT   ] Abort loading file "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp".
+  3:            Exit debugger, returning to top level.
+
+(SB-PCL::REAL-ADD-METHOD #<STANDARD-GENERIC-FUNCTION COMMON-LISP-USER::DISTANCE (3)> #<STANDARD-METHOD (#<SB-PCL:SYSTEM-CLASS COMMON-LISP:T>) {1002615C03}> NIL)
+0] 3
+
+CL-USER> (load "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp")
+While evaluating the form starting at line 39, column 0
+  of #P"/home/inline/lisp/clos/packages-and-classes/slot-order.lisp":
+
+debugger invoked on a SB-INT:SIMPLE-PROGRAM-ERROR in thread
+#<THREAD "main thread" RUNNING {1001570A13}>:
+  attempt to add the method
+    #<STANDARD-METHOD (#<ORDERED-CLASS COMMON-LISP-USER::POINT>) {10028998A3}>
+  to the generic function
+    #<STANDARD-GENERIC-FUNCTION COMMON-LISP-USER::DISTANCE (3)>;
+   but the method has fewer optional arguments than the generic function.
+
+Type HELP for debugger help, or (SB-EXT:EXIT) to exit from SBCL.
+
+restarts (invokable by number or by possibly-abbreviated name):
+  0: [RETRY   ] Retry EVAL of current toplevel form.
+  1: [CONTINUE] Ignore error and continue loading file "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp".
+  2: [ABORT   ] Abort loading file "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp".
+  3:            Exit debugger, returning to top level.
+
+(SB-PCL::REAL-ADD-METHOD #<STANDARD-GENERIC-FUNCTION COMMON-LISP-USER::DISTANCE (3)> #<STANDARD-METHOD (#<ORDERED-CLASS COMMON-LISP-USER::POINT>) {10028998A3}> NIL)
+0] 3
+
+CL-USER> (load "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp")
+While evaluating the form starting at line 50, column 0
+  of #P"/home/inline/lisp/clos/packages-and-classes/slot-order.lisp":
+
+debugger invoked on a SB-PCL::FIND-METHOD-LENGTH-MISMATCH in thread
+#<THREAD "main thread" RUNNING {1001570A13}>:
+  The generic function
+  #<STANDARD-GENERIC-FUNCTION COMMON-LISP-USER::DISTANCE (3)> takes 1 required
+  argument; was asked to find a method with specializers (POINT POINT)
+See also:
+  The ANSI Standard, Function FIND-METHOD
+
+Type HELP for debugger help, or (SB-EXT:EXIT) to exit from SBCL.
+
+restarts (invokable by number or by possibly-abbreviated name):
+  0: [RETRY   ] Retry EVAL of current toplevel form.
+  1: [CONTINUE] Ignore error and continue loading file "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp".
+  2: [ABORT   ] Abort loading file "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp".
+  3:            Exit debugger, returning to top level.
+
+((FLET SB-THREAD::RECURSIVE-SYSTEM-LOCK-THUNK :IN SB-PCL::REAL-GET-METHOD))
+0] 
+WARNING: Starting a poll(2) without a timeout while interrupts are disabled.
+3
+
+CL-USER> 3
+
+3
+CL-USER> (load "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp")
+While evaluating the form starting at line 50, column 0
+  of #P"/home/inline/lisp/clos/packages-and-classes/slot-order.lisp":
+
+debugger invoked on a SB-PCL::FIND-METHOD-LENGTH-MISMATCH in thread
+#<THREAD "main thread" RUNNING {1001570A13}>:
+  The generic function
+  #<STANDARD-GENERIC-FUNCTION COMMON-LISP-USER::DISTANCE (3)> takes 1 required
+  argument; was asked to find a method with specializers (POINT POINT)
+See also:
+  The ANSI Standard, Function FIND-METHOD
+
+Type HELP for debugger help, or (SB-EXT:EXIT) to exit from SBCL.
+
+restarts (invokable by number or by possibly-abbreviated name):
+  0: [RETRY   ] Retry EVAL of current toplevel form.
+  1: [CONTINUE] Ignore error and continue loading file "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp".
+  2: [ABORT   ] Abort loading file "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp".
+  3:            Exit debugger, returning to top level.
+
+((FLET SB-THREAD::RECURSIVE-SYSTEM-LOCK-THUNK :IN SB-PCL::REAL-GET-METHOD))
+0] 
+WARNING: Starting a poll(2) without a timeout while interrupts are disabled.
+3
+
+CL-USER> (load "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp")
+While evaluating the form starting at line 47, column 0
+  of #P"/home/inline/lisp/clos/packages-and-classes/slot-order.lisp":
+
+debugger invoked on a SB-PCL::FIND-METHOD-LENGTH-MISMATCH in thread
+#<THREAD "main thread" RUNNING {1001570A13}>:
+  The generic function
+  #<STANDARD-GENERIC-FUNCTION COMMON-LISP-USER::DISTANCE (3)> takes 1 required
+  argument; was asked to find a method with specializers (POINT POINT)
+See also:
+  The ANSI Standard, Function FIND-METHOD
+
+Type HELP for debugger help, or (SB-EXT:EXIT) to exit from SBCL.
+
+restarts (invokable by number or by possibly-abbreviated name):
+  0: [RETRY   ] Retry EVAL of current toplevel form.
+  1: [CONTINUE] Ignore error and continue loading file "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp".
+  2: [ABORT   ] Abort loading file "/home/inline/lisp/clos/packages-and-classes/slot-order.lisp".
+  3:            Exit debugger, returning to top level.
+
+((FLET SB-THREAD::RECURSIVE-SYSTEM-LOCK-THUNK :IN SB-PCL::REAL-GET-METHOD))
+0] 
+WARNING: Starting a poll(2) without a timeout while interrupts are disabled.
+3
+
+CL-USER> (quit)

@@ -1,0 +1,4 @@
+#!/bin/bash
+export SBCL_HOME=/home/inline/sbcl-current/lib/sbcl
+export MY_SBCL="/home/inline/sbcl-current/bin/sbcl --core /home/inline/sbcl-current/lib/sbcl/sbcl.core --load createnewlim9.lisp --eval (cl-user::clm)"
+exec rlwrap -l "/home/inline/clim-log9" -b "[]()'\" " --remember -c -f /home/inline/.sbcl_completions -H /home/inline/.sbcl_history -s 65535 $MY_SBCL

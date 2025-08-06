@@ -1,0 +1,4 @@
+#!/bin/bash
+export SBCL_HOME=/home/inline/sbcl-git/lib/sbcl
+export MY_SBCL="/home/inline/sbcl-git/bin/sbcl --core /home/inline/sbcl-git/lib/sbcl/sbcl.core --load createnewlimgitlabgit.lisp"
+exec rlwrap -l "/home/inline/clim-gitlab-git-log" -b "[]()'\" " --remember -c -f /home/inline/.sbcl_completions -H /home/inline/.sbcl_history -s 65535 $MY_SBCL
